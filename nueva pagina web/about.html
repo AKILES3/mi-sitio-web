@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre la página</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a> |
+    <a href="about.html">Sobre la página</a>
+</nav>
+
+<header>
+    <h1>Sobre esta página</h1>
+    <p>Aprendiendo a crear páginas web con HTML y CSS</p>
+</header>
+
+<!-- Imagen representativa -->
+<img src="web-image.jpg" alt="Imagen de la página" class="about-img">
+
+<section class="highlight">
+    <h2>Objetivo del sitio</h2>
+    <p>
+        Esta página web fue creada como un proyecto para aprender desarrollo web.
+        Aquí encontrarás información, ejemplos y contenido creado utilizando HTML y CSS.
+        El objetivo es practicar la creación de páginas y mejorar poco a poco el diseño del sitio.
+    </p>
+</section>
+
+<section class="highlight">
+    <h2>Qué encontrarás aquí</h2>
+    <p>
+        Con el tiempo, esta página irá creciendo con nuevas secciones, estilos más
+        atractivos y funcionalidades interactivas para hacerla más completa y profesional.
+        Todo pensado para que la experiencia del usuario sea clara y agradable.
+    </p>
+</section>
+
+<!-- Botón de acción -->
+<a href="index.html" class="btn">Volver al inicio</a>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+    <p>
+        <a href="#">Facebook</a> |
+        <a href="#">Twitter</a> |
+        <a href="#">Instagram</a>
+    </p>
+</footer>
+
+<!-- Script para menú sticky -->
+<script>
+    const nav = document.querySelector('nav');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            nav.classList.add('scrolled');
+        } else {
+            nav.classList.remove('scrolled');
+        }
+    });
+</script>
+
+</body>
+</html>

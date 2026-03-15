@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a> |
+    <a href="about.html">Sobre la página</a>
+</nav>
+
+<header>
+    <h1>Bienvenido a mi sitio web</h1>
+    <p>Un lugar para aprender y practicar desarrollo web</p>
+</header>
+
+<section class="highlight">
+    <h2>Introducción</h2>
+    <p>
+        Este sitio web es un proyecto para practicar HTML y CSS. Aquí encontrarás
+        ejemplos, secciones informativas y contenido organizado de manera clara y moderna.
+    </p>
+</section>
+
+<section class="highlight">
+    <h2>Qué puedes hacer aquí</h2>
+    <p>
+        Puedes navegar entre las secciones, aprender sobre cómo estructurar páginas web
+        y ver ejemplos de diseño responsive y moderno.
+    </p>
+</section>
+
+<!-- Botón de acción -->
+<a href="about.html" class="btn">Más sobre la página</a>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+    <p>
+        <a href="#">Facebook</a> |
+        <a href="#">Twitter</a> |
+        <a href="#">Instagram</a>
+    </p>
+</footer>
+
+<!-- Script para menú sticky -->
+<script>
+    const nav = document.querySelector('nav');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            nav.classList.add('scrolled');
+        } else {
+            nav.classList.remove('scrolled');
+        }
+    });
+</script>
+
+</body>
+</html>
